@@ -1,0 +1,109 @@
+=== seed 0 ===
+params: 204816  (0.82 MB fp32)
+  step      0  loss 2.9241  (4s)
+  step    400  loss 2.6510  (39s)
+  step    800  loss 2.6147  (74s)
+  step   1200  loss 2.5895  (106s)
+  step   1600  loss 2.5575  (138s)
+  step   2000  loss 2.5175  (171s)
+  step   2400  loss 2.4864  (204s)
+  step   2800  loss 2.4827  (238s)
+  step   3200  loss 2.4891  (271s)
+  step   3600  loss 2.4764  (303s)
+  step   3999  loss 2.4664  (336s)
+EVAL  KL_model 0.0540 | KL_uniform 0.3592 | KL_stale 0.5920
+PROBE spin s_i (absolute): majority 0.502 | copy-init 0.750 | shuffled-label ctrl 0.498
+   layer 0: trained 0.510  untrained 0.509
+   layer 1: trained 0.737  untrained 0.738
+   layer 2: trained 0.739  untrained 0.738
+   layer 3: trained 0.731  untrained 0.740
+   layer 4: trained 0.711  untrained 0.740
+PROBE flip parity (s_i != s_i(0)): majority 0.750 | copy-init nan | shuffled-label ctrl 0.750
+   layer 0: trained 0.758  untrained 0.758
+   layer 1: trained 0.760  untrained 0.758
+   layer 2: trained 0.786  untrained 0.758
+   layer 3: trained 0.815  untrained 0.757
+   layer 4: trained 0.821  untrained 0.756
+PROBE bond s_i s_j (Z2-invariant): majority 0.718 | copy-init nan | shuffled-label ctrl 0.718
+   layer 0: trained 0.720  untrained 0.720
+   layer 1: trained 0.723  untrained 0.718
+   layer 2: trained 0.731  untrained 0.718
+   layer 3: trained 0.746  untrained 0.717
+   layer 4: trained 0.853  untrained 0.717
+INTERVENE from layer 1: KL->cf none 0.249 probe 0.215 random 0.279 | closer-to-cf: probe 0.33 random 0.23 none 0.17
+INTERVENE from layer 2: KL->cf none 0.258 probe 0.239 random 0.278 | closer-to-cf: probe 0.26 random 0.21 none 0.16
+INTERVENE from layer 3: KL->cf none 0.254 probe 0.209 random 0.270 | closer-to-cf: probe 0.37 random 0.23 none 0.17
+INTERVENE from layer 4: KL->cf none 0.246 probe 0.221 random 0.256 | closer-to-cf: probe 0.22 random 0.18 none 0.17
+=== seed 1 ===
+params: 204816  (0.82 MB fp32)
+  step      0  loss 2.9316  (0s)
+  step    400  loss 2.6474  (33s)
+  step    800  loss 2.6197  (64s)
+  step   1200  loss 2.5979  (95s)
+  step   1600  loss 2.5593  (222s)
+  step   2000  loss 2.5282  (255s)
+  step   2400  loss 2.4828  (291s)
+  step   2800  loss 2.4765  (325s)
+  step   3200  loss 2.4886  (357s)
+  step   3600  loss 2.4739  (391s)
+  step   3999  loss 2.4753  (424s)
+EVAL  KL_model 0.0635 | KL_uniform 0.3602 | KL_stale 0.5924
+PROBE spin s_i (absolute): majority 0.504 | copy-init 0.752 | shuffled-label ctrl 0.503
+   layer 0: trained 0.512  untrained 0.512
+   layer 1: trained 0.719  untrained 0.730
+   layer 2: trained 0.646  untrained 0.736
+   layer 3: trained 0.575  untrained 0.734
+   layer 4: trained 0.556  untrained 0.735
+PROBE flip parity (s_i != s_i(0)): majority 0.752 | copy-init nan | shuffled-label ctrl 0.752
+   layer 0: trained 0.760  untrained 0.760
+   layer 1: trained 0.760  untrained 0.759
+   layer 2: trained 0.768  untrained 0.759
+   layer 3: trained 0.803  untrained 0.759
+   layer 4: trained 0.819  untrained 0.759
+PROBE bond s_i s_j (Z2-invariant): majority 0.716 | copy-init nan | shuffled-label ctrl 0.716
+   layer 0: trained 0.718  untrained 0.718
+   layer 1: trained 0.720  untrained 0.716
+   layer 2: trained 0.724  untrained 0.716
+   layer 3: trained 0.748  untrained 0.715
+   layer 4: trained 0.845  untrained 0.715
+INTERVENE from layer 1: KL->cf none 0.258 probe 0.254 random 0.295 | closer-to-cf: probe 0.36 random 0.29 none 0.18
+INTERVENE from layer 2: KL->cf none 0.252 probe 0.241 random 0.284 | closer-to-cf: probe 0.33 random 0.27 none 0.17
+INTERVENE from layer 3: KL->cf none 0.253 probe 0.235 random 0.275 | closer-to-cf: probe 0.31 random 0.23 none 0.16
+INTERVENE from layer 4: KL->cf none 0.256 probe 0.232 random 0.265 | closer-to-cf: probe 0.23 random 0.20 none 0.19
+=== seed 2 ===
+params: 204816  (0.82 MB fp32)
+  step      0  loss 2.9386  (0s)
+  step    400  loss 2.6434  (34s)
+  step    800  loss 2.6166  (67s)
+  step   1200  loss 2.5840  (100s)
+  step   1600  loss 2.5406  (195s)
+  step   2000  loss 2.5060  (293s)
+  step   2400  loss 2.4953  (325s)
+  step   2800  loss 2.4911  (357s)
+  step   3200  loss 2.4811  (389s)
+  step   3600  loss 2.4697  (422s)
+  step   3999  loss 2.4886  (454s)
+EVAL  KL_model 0.0594 | KL_uniform 0.3567 | KL_stale 0.5871
+PROBE spin s_i (absolute): majority 0.492 | copy-init 0.754 | shuffled-label ctrl 0.495
+   layer 0: trained 0.508  untrained 0.508
+   layer 1: trained 0.700  untrained 0.729
+   layer 2: trained 0.651  untrained 0.735
+   layer 3: trained 0.572  untrained 0.737
+   layer 4: trained 0.541  untrained 0.738
+PROBE flip parity (s_i != s_i(0)): majority 0.754 | copy-init nan | shuffled-label ctrl 0.754
+   layer 0: trained 0.762  untrained 0.762
+   layer 1: trained 0.767  untrained 0.762
+   layer 2: trained 0.797  untrained 0.762
+   layer 3: trained 0.819  untrained 0.761
+   layer 4: trained 0.828  untrained 0.761
+PROBE bond s_i s_j (Z2-invariant): majority 0.718 | copy-init nan | shuffled-label ctrl 0.718
+   layer 0: trained 0.719  untrained 0.719
+   layer 1: trained 0.726  untrained 0.718
+   layer 2: trained 0.736  untrained 0.718
+   layer 3: trained 0.782  untrained 0.717
+   layer 4: trained 0.854  untrained 0.717
+INTERVENE from layer 1: KL->cf none 0.251 probe 0.239 random 0.271 | closer-to-cf: probe 0.30 random 0.25 none 0.19
+INTERVENE from layer 2: KL->cf none 0.252 probe 0.242 random 0.273 | closer-to-cf: probe 0.23 random 0.24 none 0.17
+INTERVENE from layer 3: KL->cf none 0.247 probe 0.218 random 0.262 | closer-to-cf: probe 0.33 random 0.22 none 0.20
+INTERVENE from layer 4: KL->cf none 0.258 probe 0.235 random 0.265 | closer-to-cf: probe 0.23 random 0.19 none 0.19
+done
